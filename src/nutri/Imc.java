@@ -44,6 +44,7 @@ public class Imc extends javax.swing.JFrame {
 
         setDefaultCloseOperation(javax.swing.WindowConstants.DISPOSE_ON_CLOSE);
         setTitle("IMC");
+        setResizable(false);
 
         jPanel1.setBackground(new java.awt.Color(230, 230, 230));
 

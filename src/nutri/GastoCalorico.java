@@ -55,6 +55,8 @@ public class GastoCalorico extends javax.swing.JFrame {
         jLabel7 = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.DISPOSE_ON_CLOSE);
+        setTitle("Gasto Calórico");
+        setResizable(false);
 
         jPanel1.setBackground(new java.awt.Color(230, 230, 230));
 
